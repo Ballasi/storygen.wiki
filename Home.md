@@ -10,7 +10,3 @@ feel free to share issues or pull requests, i'll check them out!
 ### download
 
 ![](http://i.t.zz.mu/0416552)![Download Link](http://i.t.zz.mu/516519)
-
-### how to
-
-* [scripting](https://github.com/Zerss/storygen/wiki/scripting)
