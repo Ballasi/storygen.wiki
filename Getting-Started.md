@@ -1,4 +1,4 @@
-# how to get started with storygen~
+## how to get started with storygen~
 
 ### programs
 
