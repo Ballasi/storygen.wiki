@@ -1,4 +1,4 @@
-# basics of programming
+## basics of programming
 
 ### creating a sprite
 
