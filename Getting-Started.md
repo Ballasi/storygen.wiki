@@ -2,7 +2,7 @@
 
 ### programs
 
-you can edit storygen with every IDE that runs C#. you will only need to be able to run your program once it's done. this means, programs such as Visual Studio Code won't work as it is, I recommend you to use the Studio Community version.
+you can edit storygen with every IDE that runs C#. you will only need to be able to run your program once it's done. i recommend using [Visual Studio Community](https://www.visualstudio.com/vs/community/) to run it, but you can also use the [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner) plugin for Studio Code.
 
 ### running a new storyboard
 
