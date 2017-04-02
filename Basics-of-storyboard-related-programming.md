@@ -9,6 +9,6 @@ Layer.CreateSprite(Path, Origin, InitialX, InitialY);
 Layer.CreateAnimation(Path, Origin, FrameCount, FrameDelay, LoopType);
 Layer.CreateAnimation(Path, Origin, FrameCount, FrameDelay, LoopType, InitialX, InitialY);
 ```
-Layer are all either `Background`, `Fail`, `Pass`, `Foreground`. More [here](https://osu.ppy.sh/wiki/Storyboard_Scripting_General_Rules#Layers).
+Layer is either `Background`, `Fail`, `Pass`, `Foreground`. more [here](https://osu.ppy.sh/wiki/Storyboard_Scripting_General_Rules#Layers).
 
 ### more soon
