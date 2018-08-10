@@ -9,7 +9,17 @@ Layer.CreateSprite(Path, Origin, InitialX, InitialY);
 Layer.CreateAnimation(Path, Origin, FrameCount, FrameDelay, LoopType);
 Layer.CreateAnimation(Path, Origin, FrameCount, FrameDelay, LoopType, InitialX, InitialY);
 ```
-Layer is either `Background`, `Fail`, `Pass`, `Foreground`. more [here](https://osu.ppy.sh/wiki/Storyboard_Scripting_General_Rules#Layers).
+Layer is either `Background`, `Fail`, `Pass` or `Foreground`. more [here](https://osu.ppy.sh/wiki/Storyboard_Scripting_General_Rules#Layers).
+
+Origin is either `TopLeft`, `TopCentre`, `TopRight`, `CentreLeft`, `Centre`, `CentreRight`, `BottomLeft`, `BottomCentre` or `BottomRight`.
+
+### easings
+
+easings are used, in storyboarding, in order to smoothen an object's parameter, such as movement. there are various ones and are all specified in [this website](https://easings.net).
+
+when using the program, you could specify `Out`, `In`, `QuadIn`, `QuadOut`, `QuadInOut`, `CubicIn`, `CubicOut`, `CubicInOut`, `QuartIn`, `QuartOut`, `QuartInOut`, `QuintIn`, `QuintOut`, `QuintInOut`, `SineIn`, `SineOut`, `SineInOut`, `ExpoIn`, `ExpoOut`, `ExpoInOut`, `CircIn`, `CircOut`, `CircInOut`, `ElasticIn`, `ElasticOut`, `ElasticHalfOut`, `ElasticQuarterOut`, `ElasticInOut`, `BackIn`, `BackOut`, `BackInOut`, `BounceIn`, `BounceOut` or `BounceInOut`.
+
+don't specify any in order to have a linear movement.
 
 ### move functions
 
