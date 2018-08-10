@@ -11,4 +11,84 @@ Layer.CreateAnimation(Path, Origin, FrameCount, FrameDelay, LoopType, InitialX, 
 ```
 Layer is either `Background`, `Fail`, `Pass`, `Foreground`. more [here](https://osu.ppy.sh/wiki/Storyboard_Scripting_General_Rules#Layers).
 
-### more soon
+### move functions
+
+these are the available function for movements (resp. with MoveX and MoveY):
+```
+Sprite.Move(Time, Position)
+Sprite.Move(Time, X, Y)
+Sprite.Move(StartTime, EndTime, StartPosition, EndPosition)
+Sprite.Move(StartTime, EndTime, StartX, StartY, EndX, EndY) 
+Sprite.Move(Easing, StartTime, EndTime, StartPosition, EndPosition)
+Sprite.Move(Easing, StartTime, EndTime, StartX, StartY, EndX, EndY) 
+```
+Position, StartPosition and EndPosition is a [Vector2](https://github.com/Zerss/storygen/blob/master/storygen/Util/Vector2.cs) type that can have two attributes, X and Y.
+
+### scale functions
+
+these are the available functions for scaling (resp. with ScaleVec):
+```
+Sprite.Scale(Time, Scale)
+Sprite.Scale(StartTime, EndTime, StartRatio, EndRatio)
+Sprite.Scale(Easing, StartTime, EndTime, StartRatio, EndRatio)
+```
+
+### rotate functions
+
+these are the available functions for rotation:
+```
+Sprite.Rotate(Time, Angle)
+Sprite.Rotate(StartTime, EndTime, StartAngle, EndAngle)
+Sprite.Rotate(Easing, StartTime, EndTime, StartAngle, EndAngle)
+```
+angles are expressed in radians.
+
+### opacity functions
+
+these are the available functions for opacity:
+```
+Sprite.Fade(Time, Opacity)
+Sprite.Fade(StartTime, EndTime, StartOpacity, EndOpacity)
+Sprite.Fade(Easing, StartTime, EndTime, StartOpacity, EndOpacity)
+```
+
+### color functions
+
+these are the available functions for coloring:
+```
+Sprite.Color(Time, Color)
+Sprite.Color(Time, R, G, B)
+Sprite.Color(StartTime, EndTime, StartColor, EndColor)
+Sprite.Color(StartTime, EndTime, StartR, StartG, StartB, EndR, EndG, EndB)
+Sprite.Color(Easing, StartTime, EndTime, StartColor, EndColor)
+Sprite.Color(Easing, StartTime, EndTime, StartR, StartG, StartB, EndR, EndG, EndB)
+```
+Color, StartColor and EndColor is a [Color](https://github.com/Zerss/storygen/blob/master/storygen/Util/Color.cs) type that can have two attributes, R, G and B.
+
+### parameters functions
+
+these are the available functions:
+```
+Sprite.HFlip(StartTime, EndTime)
+Sprite.VFlip(StartTime, EndTime)
+Sprite.Additive(StartTime, EndTime)
+```
+
+### loops and triggers
+
+these are the available functions:
+```
+Sprite.BeginLoop(Time, LoopCount)
+Sprite.EndLoop()
+Sprite.OnTrigger(StartTime, EndTime, TriggerType)
+Sprite.EndTrigger()
+```
+TriggerType is a string that can take several values. see [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Cheat_Sheet) for more info.
+
+e.g.
+```
+Sprite.BeginLoop(300, 4);
+    Sprite.Move(CubicInOut, 0, 100, 50, 150);
+    Sprite.Move(CubicInOut, 100, 200, 150, 50);
+Sprite.EndLoop();
+```
