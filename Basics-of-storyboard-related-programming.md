@@ -102,3 +102,37 @@ Sprite.BeginLoop(300, 4);
     Sprite.Move(CubicInOut, 100, 200, 150, 50);
 Sprite.EndLoop();
 ```
+
+## advanced functions
+
+### hide function
+
+this function is used in order to create a fake object, for instance to be able to retrieve any affectations (movements, fading, ...) about it. this element won't be rendered and won't appear on the final .osb file:
+```
+Sprite.Hide()
+```
+
+### parameters
+
+allows the storyboarder to get a sprite's parameter:
+```
+Sprite.getPath()
+Sprite.getOrigin()
+Sprite.getX()
+Sprite.getY()
+Sprite.IsHidden()
+Sprite.getAffectations() // outputs every affectations in the .osb format in a O(1), not recommended to use
+Sprite.getFirstLine() // outputs the initial line of the sprite in the .osb format, not recommended to use
+```
+
+### get functions
+
+these functions allows the storyboarder to retrieve any values concerning the affectations of a sprite at any moment:
+```
+Sprite.getPositionAt(Time)
+Sprite.getOpacityAt(Time)
+Sprite.getScaleAt(Time)
+Sprite.getXScaleAt(Time)
+Sprite.getYScaleAt(Time)
+Sprite.getRotationAt(Time)
+```
