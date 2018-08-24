@@ -133,3 +133,10 @@ Sprite.getXScaleAt(Time)
 Sprite.getYScaleAt(Time)
 Sprite.getRotationAt(Time)
 ```
+
+### merge with
+
+these functions allows the storyboarder to merge its current project with another `.osb` file and add its content to the project:
+```csharp
+MergeWith(Path)
+```
