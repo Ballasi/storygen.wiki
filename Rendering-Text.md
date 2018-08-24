@@ -27,6 +27,16 @@ Font.WriteSentence(Text, Time, Position, Origin, Layer, Alignment)
 
 you can also add an optional parameter `Size = 480.0 / 1080.0` which modifies the sizes of the sprites. it's not recommended to change this value
 
-this commands outputs the list of `Sprite` used in order to make the sentence
+this commands outputs a `Sentence` object
 
-if you need to retrieve the position of the sprite, you can use `Sprite.getX()` and `Sprite.getY()`
+### sentences
+
+a `Sentence` type take three values
+
+`Sentence.Size` gives you the width of the sentence
+
+`Sentence.Sprites` gives you a list of `Sprite` involved in the making of your sentence
+
+`Sentence.Alignment` gives you the alignment of your text in a `TextAlign` type. see above
+
+if you need to retrieve the original position of one of the sprite located in the `Sentence.Sprites` list, you can use `Sprite.getX()` and `Sprite.getY()`
