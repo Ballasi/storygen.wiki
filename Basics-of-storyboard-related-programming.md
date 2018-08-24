@@ -3,7 +3,7 @@
 ### creating a sprite
 
 creating a sprite is easy; all layers have already been determined. you can create a sprite in these layers simply by using the `.CreateSprite()` command. this command can be used using theses methods:
-```
+```csharp
 Layer.CreateSprite(Path, Origin)
 Layer.CreateSprite(Path, Origin, InitialX, InitialY)
 Layer.CreateAnimation(Path, Origin, FrameCount, FrameDelay, LoopType)
@@ -24,7 +24,7 @@ don't specify any in order to have a linear movement.
 ### move functions
 
 these are the available function for movements (resp. with MoveX and MoveY):
-```
+```csharp
 Sprite.Move(Time, Position)
 Sprite.Move(Time, X, Y)
 Sprite.Move(StartTime, EndTime, StartPosition, EndPosition)
@@ -37,7 +37,7 @@ Position, StartPosition and EndPosition is a [Vector2](https://github.com/Zerss/
 ### scale functions
 
 these are the available functions for scaling (resp. with ScaleVec):
-```
+```csharp
 Sprite.Scale(Time, Scale)
 Sprite.Scale(StartTime, EndTime, StartRatio, EndRatio)
 Sprite.Scale(Easing, StartTime, EndTime, StartRatio, EndRatio)
@@ -46,7 +46,7 @@ Sprite.Scale(Easing, StartTime, EndTime, StartRatio, EndRatio)
 ### rotate functions
 
 these are the available functions for rotation:
-```
+```csharp
 Sprite.Rotate(Time, Angle)
 Sprite.Rotate(StartTime, EndTime, StartAngle, EndAngle)
 Sprite.Rotate(Easing, StartTime, EndTime, StartAngle, EndAngle)
@@ -56,7 +56,7 @@ angles are expressed in radians.
 ### opacity functions
 
 these are the available functions for opacity:
-```
+```csharp
 Sprite.Fade(Time, Opacity)
 Sprite.Fade(StartTime, EndTime, StartOpacity, EndOpacity)
 Sprite.Fade(Easing, StartTime, EndTime, StartOpacity, EndOpacity)
@@ -65,7 +65,7 @@ Sprite.Fade(Easing, StartTime, EndTime, StartOpacity, EndOpacity)
 ### color functions
 
 these are the available functions for coloring:
-```
+```csharp
 Sprite.Color(Time, Color)
 Sprite.Color(Time, R, G, B)
 Sprite.Color(StartTime, EndTime, StartColor, EndColor)
@@ -78,7 +78,7 @@ Color, StartColor and EndColor is a [Color](https://github.com/Zerss/storygen/bl
 ### parameters functions
 
 these are the available functions:
-```
+```csharp
 Sprite.HFlip(StartTime, EndTime)
 Sprite.VFlip(StartTime, EndTime)
 Sprite.Additive(StartTime, EndTime)
@@ -87,7 +87,7 @@ Sprite.Additive(StartTime, EndTime)
 ### loops and triggers
 
 these are the available functions:
-```
+```csharp
 Sprite.BeginLoop(Time, LoopCount)
 Sprite.EndLoop()
 Sprite.OnTrigger(StartTime, EndTime, TriggerType)
@@ -96,7 +96,7 @@ Sprite.EndTrigger()
 TriggerType is a string that can take several values. see [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Cheat_Sheet) for more info.
 
 e.g.
-```
+```csharp
 Sprite.BeginLoop(300, 4);
     Sprite.Move(CubicInOut, 0, 100, 50, 150);
     Sprite.Move(CubicInOut, 100, 200, 150, 50);
@@ -107,15 +107,12 @@ Sprite.EndLoop();
 
 ### hide function
 
-this function is used in order to create a fake object, for instance to be able to retrieve any affectations (movements, fading, ...) about it. this element won't be rendered and won't appear on the final .osb file:
-```
-Sprite.Hide()
-```
+this function is used in order to create a fake object, for instance to be able to retrieve any affectations (movements, fading, ...) about it. this element won't be rendered and won't appear on the final .osb file. you can call it using `Sprite.Hide()`
 
 ### parameters
 
 allows the storyboarder to get a sprite's parameter:
-```
+```csharp
 Sprite.getPath()
 Sprite.getOrigin()
 Sprite.getX()
@@ -128,7 +125,7 @@ Sprite.getFirstLine() // outputs the initial line of the sprite in the .osb form
 ### get functions
 
 these functions allows the storyboarder to retrieve any values concerning the affectations of a sprite at any moment:
-```
+```csharp
 Sprite.getPositionAt(Time)
 Sprite.getOpacityAt(Time)
 Sprite.getScaleAt(Time)
