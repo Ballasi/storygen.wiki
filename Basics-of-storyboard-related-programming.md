@@ -138,3 +138,11 @@ these functions allows the storyboarder to merge its current project with anothe
 ```csharp
 MergeWith(Path)
 ```
+
+### script folder
+
+these functions allow the storyboarder to query the script's folder path:
+
+```csharp
+getScriptFolder()
+```
