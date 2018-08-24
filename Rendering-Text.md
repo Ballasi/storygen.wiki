@@ -39,4 +39,6 @@ a `Sentence` type take three values
 
 `Sentence.Alignment` gives you the alignment of your text in a `TextAlign` type. see above
 
+`Sentence.Length` gives you the number of character in the sentence, not counting any spaces
+
 if you need to retrieve the original position of one of the sprite located in the `Sentence.Sprites` list, you can use `Sprite.getX()` and `Sprite.getY()`
