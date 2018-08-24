@@ -1,5 +1,3 @@
-## basics of programming
-
 ### creating a sprite
 
 creating a sprite is easy; all layers have already been determined. you can create a sprite in these layers simply by using the `.CreateSprite()` command. this command can be used using theses methods:
