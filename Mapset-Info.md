@@ -6,7 +6,7 @@ you can get an array list of `Beatmaps` using the `Mapset.getBeatmaps()` functio
 
 there are also miscellaneous commands you can use to retrieve any information:
 
-```
+```csharp
 Mapset.BeatDuration
 Mapset.getArtistName()
 Mapset.getTitle()
@@ -19,7 +19,7 @@ you could pick any beatmaps you want in order to make sprites on certain difficu
 
 in order to create sprites on a certain difficulty, you can use the following commands:
 
-```
+```csharp
 Beatmap.Layer.CreateSprite()
 Beatmap.Layer.CreateAnimation()
 ```
@@ -28,7 +28,7 @@ for more informations about the `CreateSprite()` and `CreateAnimation()` functio
 
 there are also miscellaneous commands you can use to retrieve any information:
 
-```
+```csharp
 Beatmap.getBPMAt(Time)
 Beatmap.getSliderVelocityAt(Time)
 ```
