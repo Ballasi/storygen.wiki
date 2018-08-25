@@ -13,6 +13,7 @@ Mapset.getTitle()
 Mapset.getCreator()
 Mapset.getBPM()
 Mapset.getBPMAt(Time)
+Mapset.getBeatDurationAt(Time)
 ```
 
 you could pick any beatmaps you want in order to make sprites on certain difficulties when retrieving for `Beatmap.getDifficultyName()`. it is recommended to use a `foreach (Beatmap Beatmap in Mapset.getBeatmaps())` to reach out to the various difficulties available in your mapset
