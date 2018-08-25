@@ -25,7 +25,7 @@ Font.WriteSentence(Text, Time, Position, Origin, Layer, Alignment)
 
 `Alignment` is a `TextAlign` type that can be `TextAlign.Left`, `TextAlign.Centre` or `TextAlign.Right` and give the alignment of the text
 
-you can also add an optional parameter `Size = 480.0 / 1080.0` which modifies the sizes of the sprites. it's not recommended to change this value
+you can also add two optional parameters `ScaleSprite = true` and `Size = 480.0 / 1080.0` which automatically give a Scale affectation to your sprite and modifies the sizes of the sprites. it's not recommended to change Size as it's adapted to 1080p screens
 
 this commands outputs a `Sentence` object
 
