@@ -31,7 +31,7 @@ this commands outputs a `Sentence` object
 
 ### sentences
 
-a `Sentence` type take three values
+a `Sentence` type take four values
 
 `Sentence.Size` gives you the width of the sentence
 
