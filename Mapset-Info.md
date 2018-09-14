@@ -42,6 +42,6 @@ when on a certain beatmap, you can query its hitobjects in an array list of `Hit
 
 there is three types of hitobjects currently supported, `HitObjectType.Circle`, `HitObjectType.Slider` and `HitObjectType.Spinner` (_note: mania still isn't supported_)
 
-you can query various information about the hitobject such as its start time, using `HitObject.StartTime`, its end time, using `HitObject.EndTime` or its type, using `HitObject.getType()`
+you can query various information about the hitobject such as its start time, using `HitObject.StartTime`, its end time, using `HitObject.EndTime` its type, using `HitObject.getType()` or its combo color, using `HitObject.Color`
 
 to retrieve any information about cursor positioning, simply use `HitObject.getInitialPosition()` or `HitObject.PositionAt(Time)` (_note: there isn't a slider support on the second function_)
